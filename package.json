@@ -1,0 +1,55 @@
+{
+  "name": "free-or-paid",
+  "version": "1.0.0",
+  "description": "Is it free, freemium, a trial or paid? 1,700 popular apps checked by hand, with a lookup function and CLI.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./apps.json": "./apps.json"
+  },
+  "bin": {
+    "free-or-paid": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "apps.json",
+    "apps.csv",
+    "LICENSE",
+    "LICENSE-CODE"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/validate.mjs && node scripts/build.mjs --check && node --test"
+  },
+  "keywords": [
+    "pricing",
+    "free",
+    "freemium",
+    "saas",
+    "dataset",
+    "free-trial",
+    "open-source",
+    "apps",
+    "cli"
+  ],
+  "homepage": "https://costdar.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dalem07bro-jpg/free-or-paid.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dalem07bro-jpg/free-or-paid/issues"
+  },
+  "license": "(MIT AND CC-BY-4.0)",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,39 @@
+name: Add an app
+description: Suggest an app or website that is missing from the dataset.
+title: "Add: "
+labels: ["data: new app"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: Notion
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      description: Lowercase, without https:// and without www.
+      placeholder: notion.so
+    validations:
+      required: true
+  - type: dropdown
+    id: label
+    attributes:
+      label: Label
+      options: [free, freemium, trial, paid, open-source, shop]
+    validations:
+      required: true
+  - type: input
+    id: pricing
+    attributes:
+      label: Official pricing page
+      placeholder: https://www.notion.so/pricing
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category (optional)
+      description: An existing category from apps.csv, for example note-taking-apps

@@ -1,0 +1,33 @@
+name: Wrong label
+description: An app is marked free, freemium, trial or paid, but that is not right (any more).
+title: "Wrong label: "
+labels: ["data: wrong label"]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      description: The domain as it appears in apps.csv
+      placeholder: notion.so
+    validations:
+      required: true
+  - type: dropdown
+    id: correct
+    attributes:
+      label: Correct label
+      options: [free, freemium, trial, paid, open-source, shop]
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Link to the official pricing page that shows the correct label
+      placeholder: https://www.notion.so/pricing
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Quote from the pricing page (optional)
+      description: The sentence that proves it, for example "Free forever for individuals"
